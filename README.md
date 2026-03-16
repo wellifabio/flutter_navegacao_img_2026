@@ -3,7 +3,9 @@
 Projeto simples com três telas e pilha de navegação e utilização de imagens interna
 ![Pilha](./assets/info/pilha.png)
 
-- Estrutura de arquivos
+## Passo a passo de como iniciar um novo projeto com navegação de telas
+CTRL + Shift + P -> Flutter: new Project, Empty ..., Escolha a pasta, de um nome
+- Crie a seguinte estura de arquivos
 ```
 lib
     main.dart
