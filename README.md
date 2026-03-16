@@ -167,3 +167,11 @@ class Topo extends StatelessWidget {
 ```
 ### Resultado
 ![Screenshot](./assets/info/screenshot.png)
+
+## Passo a passo para testar este códico
+- 1 Clone este repositório.
+- 2 Abra com VsCode, instale as dependências e execute o lib/main.dart
+```bash
+flutter pub get
+flutter run
+```
